@@ -43,10 +43,10 @@ on the correct GitHub repository matching the app.
 For a general repository issue or app ideas [open an issue here][issue]
 
 
-[app-gatus]: https://github.com/mreditor97/app-gatus/tree/0.0.1
+[app-gatus]: https://github.com/mreditor97/app-gatus/tree/1.0.0
 [gatus-issue]: https://github.com/mreditor97/app-gatus/issues
 
-[gatus-version-shield]: https://img.shields.io/badge/version-v0.0.1-blue.svg
+[gatus-version-shield]: https://img.shields.io/badge/version-v1.0.0-blue.svg
 
 [gatus-aarch64-shield]: https://img.shields.io/badge/aarch64-yes-green.svg
 
